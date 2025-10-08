@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-cont{
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cont-A{
+    width: 84%;
+    height: 100%;
+    justify-content: space-between;
+    /* background-color: blue; */
+}
+
+.cont-B{
+    width: 15%;
+    height: 100%;
+    padding: 15px;
+    background-color: rgb(12, 181, 26);    
+}
+
+.cont-a{
+    width: 100%;
+    height: 40%;
+    padding: 10px;
+    display: flex;
+}
+
+.cont-aa{
+    width: 70%;
+    height: 100%;
+    background-color: rgb(139, 94, 11);
+    margin-inline-end: 10px;  
+}
+
+.contab{
+    width: 30%;
+    height: 95%;  
+}
+
+.aba{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(139, 94, 11);
+    margin-bottom: 12px;
+}
+.abb{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(139, 94, 11);
+}
+
+.cont-b{
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    display: flex;
+    margin-inline-end: 10px;   
+}
+
+.ba{
+    width: 33%;
+    height: 100%;
+    margin-inline-end: 10px;
+    background-color: rgb(139, 94, 11);
+}
+
+.bb{
+    width: 67%;
+    height: 100%;
+    background-color: rgb(139, 94, 11);
+}
+
+.cont-c{
+    width: 100%;
+    height: 30%;
+    padding: 10px;
+    display: flex;
+}
+
+.ca,.cb,.cc{
+    width: 33.3%;
+    height: 100%;
+    margin-inline: 5px;
+    background-color: rgb(139, 94, 11);
+
+}
